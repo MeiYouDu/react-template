@@ -22,7 +22,6 @@
 		"removeComments": false,
 		"lib": ["esnext", "dom"],
 		"jsx": "preserve",
-		"jsxImportSource": "react-jsx"
 	},
 	"include": ["src/**/*", "test/**/*", "."],
 	"exclude": [

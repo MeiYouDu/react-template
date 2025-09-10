@@ -43,6 +43,7 @@
 		"@types/node": "^24.3.1",
 		"@types/react": "^19.1.12",
 		"@types/react-dom": "^19.1.9",
+		"@types/react-router": "^5.1.20",
 		"@types/webpack": "^5.28.5",
 		"@types/webpack-env": "^1.18.8",
 		"@vercel/webpack-asset-relocator-loader": "^1.10.0",
@@ -109,6 +110,7 @@
 		"core-js": "^3.45.1",
 		"node-polyfill-webpack-plugin": "^4.1.0",
 		"react": "^19.1.1",
-		"react-dom": "^19.1.1"
+		"react-dom": "^19.1.1",
+		"react-router": "^7.8.2"
 	}
 }

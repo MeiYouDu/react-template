@@ -11,7 +11,7 @@ const CONTEXT = cwd();
 /**
  * 用例入口
  */
-const EXAMPLE_ENTRY = resolve(__dirname, "src/main.ts");
+const EXAMPLE_ENTRY = resolve(__dirname, "src/main.tsx");
 /**
  * 用例编译输出目录
  */
