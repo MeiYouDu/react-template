@@ -1,0 +1,12 @@
+{
+	"async": true,
+	"typescript": {
+		"configFile": "./tsconfig.json",
+		"diagnosticOptions": {
+			"syntactic": true,
+			"semantic": true,
+			"global": true,
+			"declaration": true
+		}
+	}
+}
