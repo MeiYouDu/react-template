@@ -1,15 +1,34 @@
 import { createBrowserRouter } from "react-router";
-import Welcome from "@/pages/welcome.tsx";
-import Content from "@/pages/content.tsx";
+import HydrateFallback from "@/pages/hydrateFallback.tsx";
 
 const router = createBrowserRouter([
 	{
 		path: "/",
-		Component: Welcome,
+		hydrateFallbackElement: HydrateFallback,
+		lazy: async function () {
+			return {
+				Component: (
+					await import(
+						/* webpackChunkName: "welcome" */
+						"@/pages/welcome"
+					)
+				).default,
+			};
+		},
 	},
 	{
 		path: "/content",
-		Component: Content,
+		lazy: async function () {
+			return {
+				Component: (
+					await import(
+						/* webpackChunkName: "content" */
+						/* webpackPrefetch: true */
+						"@/pages/content"
+					)
+				).default,
+			};
+		},
 	},
 ]);
 
