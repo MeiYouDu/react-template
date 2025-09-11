@@ -26,6 +26,10 @@ const config: Configuration = {
 			"js/[name].[contenthash:8].bundle.js",
 	},
 	resolve: {
+		alias: {
+			"@": resolve(__dirname, "./src"),
+			"@test": resolve(__dirname, "./test"),
+		},
 		fullySpecified: false,
 		extensions: [
 			".js",

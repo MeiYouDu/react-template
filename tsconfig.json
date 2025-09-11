@@ -22,6 +22,10 @@
 		"removeComments": false,
 		"lib": ["esnext", "dom"],
 		"jsx": "preserve",
+		"paths": {
+			"@/*": ["src/*"],
+			"@test/*": ["test/*"]
+		}
 	},
 	"include": ["src/**/*", "test/**/*", "."],
 	"exclude": [

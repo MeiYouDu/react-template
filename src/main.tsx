@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import App from "./pages/app.tsx";
+import App from "@/pages/app.tsx";
 
 const root = document.getElementById("app");
 

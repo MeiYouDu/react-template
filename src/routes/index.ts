@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router";
-import Welcome from "../pages/welcome.tsx";
-import Content from "../pages/content.tsx";
+import Welcome from "@/pages/welcome.tsx";
+import Content from "@/pages/content.tsx";
 
 const router = createBrowserRouter([
 	{
