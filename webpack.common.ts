@@ -148,6 +148,7 @@ const config: Configuration = {
 		new ForkTsCheckerWebpackPlugin(),
 		new NodePolyfillWebpackPlugin(),
 		new EslintWebpackPlugin({
+			failOnError: env.NODE_ENV === "production",
 			lintDirtyModulesOnly:
 				env.NODE_ENV === "development",
 			configType: "flat",
