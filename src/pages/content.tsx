@@ -1,4 +1,4 @@
 function Content() {
-	return <div>welcome</div>;
+	return <div>content</div>;
 }
 export default Content;

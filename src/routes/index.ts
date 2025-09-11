@@ -18,6 +18,7 @@ const router = createBrowserRouter([
 	},
 	{
 		path: "/content",
+		hydrateFallbackElement: HydrateFallback,
 		lazy: async function () {
 			return {
 				Component: (
