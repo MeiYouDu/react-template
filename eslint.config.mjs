@@ -50,7 +50,7 @@ export default ts.config(
 	},
 	// Node.js environment (servers, scripts, config files)
 	{
-		files: ["*.{js,mjs}"],
+		files: ["*.{js,cjs,mjs}"],
 		languageOptions: {
 			globals: { ...globals.node },
 		},

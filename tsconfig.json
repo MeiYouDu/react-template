@@ -27,12 +27,11 @@
 			"@test/*": ["test/*"]
 		}
 	},
-	"include": ["src/**/*", "test/**/*", "."],
+	"include": ["src/**/*", "test/**/*", "*.ts"],
 	"exclude": [
 		"node_modules",
 		"src/public",
 		"dist",
-		"eslint.config.mjs"
 	],
 	"ts-node": {
 		"compilerOptions": {

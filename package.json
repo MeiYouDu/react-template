@@ -2,9 +2,13 @@
 	"name": "react-template",
 	"version": "0.0.0",
 	"description": "react模板工程",
+	"homepage": "https://github.com/MeiYouDu/react-template#readme",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/MeiYouDu/react-template"
+	},
+	"bugs": {
+		"url": "https://github.com/MeiYouDu/react-template/issues"
 	},
 	"keywords": [
 		"react",
@@ -12,10 +16,6 @@
 	],
 	"author": "MeiYouDu",
 	"license": "ISC",
-	"bugs": {
-		"url": "https://github.com/MeiYouDu/react-template/issues"
-	},
-	"homepage": "https://github.com/MeiYouDu/react-template#readme",
 	"packageManager": "pnpm@10.14.0",
 	"scripts": {
 		"prepare": "husky",
